@@ -25,5 +25,5 @@ Los precios para cualquier persona que tenga relación con la USAL quedarían de
    
 Se trata de **10€ de descuento sobre las cuotas existentes**.
 
- ¿Te animas a probarnos?. **La primera clase es gratuita**.
+ ¿Te animas a probarnos? **Contacta con nosotros y reserva tu clase**.
 
